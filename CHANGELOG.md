@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.10.1] - 2026-12-23
+
+### 🔧 Dependencies
+
+- *(deps)* Bump clap from 4.6.9 to 4.6.10
+- *(deps)* Bump taiki-e/install-action in /.github/workflows
+- *(deps)* Bump release-plz/action in /.github/workflows
+- *(deps)* Bump serde from 1.0.229 to 1.0.230
+- *(deps)* Update rust dependencies
+
+
+
 ## [0.10.0] - 2026-11-28
 
 ### 🚀 Features
